@@ -128,7 +128,7 @@
     "autoprefixer": "^10.5.0",
     "babel-loader": "^9.2.1",
     "commitizen": "^4.3.1",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.4",
     "css-loader": "^7.1.4",
     "daisyui": "^4.12.24",
     "eslint": "^9.39.4",
